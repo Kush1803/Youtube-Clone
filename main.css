@@ -1,0 +1,78 @@
+body{
+    margin: 0;
+    padding-top: 60px;
+    padding-left: 80px;
+    padding-right: 12px;
+    background-color: rgb(246, 246, 246);
+    
+}
+a{
+    text-decoration: none;
+}
+
+p{
+    font-family: Roboto;
+    margin: 0;
+}
+.main-grid{
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 35px;
+}
+
+.video-info-grid{
+    margin-top: 4px;
+    display:grid;
+    grid-template-columns: 50px 250px;
+}
+
+.tambnail{
+    width: 100%;
+}
+
+.channel{
+    width: 40px;
+    height:40px;
+    border-radius: 50%;
+}
+
+.info-channel{
+    margin:0;
+    font-size:14px;
+    font-weight: 600;
+}
+
+.channel-name{
+    color: gray;
+    font-size: 12px;
+    margin-top:10px;
+}
+
+.channel-views{
+    color: gray;
+    font-size: 12px;
+    margin-top: 1px;
+}
+
+.position{
+    position: relative;
+}
+
+.time-count{
+    position: absolute;
+    background-color: black;
+    font-size: 14px;
+    color:white;
+    bottom: 11px;
+    right: 6px;
+    border-width:0.5px;
+    border-radius: 2px;
+    border-style: solid;
+    border-color: black;
+}
+.video-card{
+    vertical-align: top;
+    padding: 4px;
+}
